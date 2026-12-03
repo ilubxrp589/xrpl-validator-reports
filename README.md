@@ -46,6 +46,7 @@ appear in the next report's "Corrections to earlier reports" section.
 
 | Day | Summary |
 |---|---|
+| [2026-12-02](reports/2026/2026-12-02.md) · [PDF](reports/2026/2026-12-02.pdf) | Normal · coverage 100.000% · 0 engine receipts · 0 deployments |
 | [2026-12-01](reports/2026/2026-12-01.md) · [PDF](reports/2026/2026-12-01.pdf) | Normal · coverage 100.000% · 0 engine receipts · 0 deployments |
 | [2026-11-30](reports/2026/2026-11-30.md) · [PDF](reports/2026/2026-11-30.pdf) | Normal · coverage 100.000% · 0 engine receipts · 0 deployments |
 | [2026-11-29](reports/2026/2026-11-29.md) · [PDF](reports/2026/2026-11-29.pdf) | Normal · coverage 100.000% · 0 engine receipts · 0 deployments |
