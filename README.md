@@ -46,6 +46,7 @@ appear in the next report's "Corrections to earlier reports" section.
 
 | Day | Summary |
 |---|---|
+| [2026-12-20](reports/2026/2026-12-20.md) · [PDF](reports/2026/2026-12-20.pdf) | Not assessed · 0 engine receipts · 0 deployments |
 | [2026-12-19](reports/2026/2026-12-19.md) · [PDF](reports/2026/2026-12-19.pdf) | Not assessed · 0 engine receipts · 1 deployment |
 | [2026-12-18](reports/2026/2026-12-18.md) · [PDF](reports/2026/2026-12-18.pdf) | Not assessed · 0 engine receipts · 0 deployments |
 | [2026-12-17](reports/2026/2026-12-17.md) · [PDF](reports/2026/2026-12-17.pdf) | Not assessed · 0 engine receipts · 0 deployments |
